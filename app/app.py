@@ -143,7 +143,7 @@ with why:
              "wind_speed", "wind_dir_sin", "wind_dir_cos"]
     chosen = st.selectbox("Choose a metric to explain", names)
     st.image("https://raw.githubusercontent.com/Tayyaba-Hidayat/AgentWeather/"
-             f"main/lime_charts/{chosen}.png")
+             f"main/lime_charts/lime_charts/{chosen}.png"))
 
 with health:
     st.subheader("Drift now")
