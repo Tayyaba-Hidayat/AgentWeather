@@ -302,10 +302,20 @@ add_log("ledger", metric="_state", target_ts=0, forecast=0.0,
         state=json.dumps(result["memory"]))
 
 os.makedirs(os.path.join(HERE, "outputs"), exist_ok=True)
+try:  # keep the recent log history for the dashboard
+    with open(os.path.join(HERE, "outputs", "latest.json"), encoding="utf-8") as f:
+        history = json.load(f).get("history", {})
+except (OSError, ValueError):
+    history = {}
+for kind in ("calls", "failures", "drift", "alerts"):
+    rows = [{k: str(v)[:600] if k in ("time", "prompt", "response") else v
+             for k, v in row.items() if k not in ("city", "id")} for row in LOGS[kind]]
+    history[kind] = (history.get(kind, []) + rows)[-100:]
 with open(os.path.join(HERE, "outputs", "latest.json"), "w", encoding="utf-8") as f:
     json.dump({"run_time": str(NOW), "forecast": result["forecast"],
                "alerts": result["alerts"], "report": result["memory"].get("report", ""),
-               "drift": result["drift"], "failed_llm_calls": len(LOGS["failures"])}, f, indent=1)
+               "drift": result["drift"], "failed_llm_calls": len(LOGS["failures"]),
+               "history": history}, f, indent=1)
 
 names = {"ledger": "lahore_forecast_ledger", "calls": "lahore_agent_calls",
          "failures": "lahore_failures", "drift": "lahore_drift_log",
