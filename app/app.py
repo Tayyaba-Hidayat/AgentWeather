@@ -98,7 +98,7 @@ with today:
          f"first hour: {arrows[int((direction + 22.5) // 45) % 8]} from {direction:.0f}°")
 
     st.subheader("📖 Today's story")
-    st.markdown(f'<div class="card">{html.escape(data.get("report", "No report yet."))}</div>',
+    st.markdown(f'<div class="card">{html.escape(data.get("report", "No report yet.").replace("**", ""))}</div>',
                 unsafe_allow_html=True)
 
     st.subheader("⏰ Hour by hour")
