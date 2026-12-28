@@ -1,61 +1,6 @@
 {
- "run_time": "2026-12-27 21:26:39.805459+00:00",
+ "run_time": "2026-12-28 02:06:03.024522+00:00",
  "forecast": [
-  {
-   "target_ts": 1798408800,
-   "aqi": 199.59,
-   "temperature": 11.18,
-   "precipitation": 0.07,
-   "humidity": 89.58,
-   "uv_index": 0.09,
-   "wind_speed": 1.06,
-   "rain_probability": 0.08,
-   "wind_direction": 15.65
-  },
-  {
-   "target_ts": 1798412400,
-   "aqi": 201.24,
-   "temperature": 10.51,
-   "precipitation": 0.11,
-   "humidity": 89.89,
-   "uv_index": 0.15,
-   "wind_speed": 1.09,
-   "rain_probability": 0.08,
-   "wind_direction": 18.38
-  },
-  {
-   "target_ts": 1798416000,
-   "aqi": 201.17,
-   "temperature": 10.7,
-   "precipitation": 0.04,
-   "humidity": 89.4,
-   "uv_index": 0.18,
-   "wind_speed": 1.12,
-   "rain_probability": 0.08,
-   "wind_direction": 15.46
-  },
-  {
-   "target_ts": 1798419600,
-   "aqi": 204.94,
-   "temperature": 10.13,
-   "precipitation": 0.04,
-   "humidity": 90.06,
-   "uv_index": 0.21,
-   "wind_speed": 1.17,
-   "rain_probability": 0.11,
-   "wind_direction": 18.69
-  },
-  {
-   "target_ts": 1798423200,
-   "aqi": 215.65,
-   "temperature": 9.98,
-   "precipitation": 0.04,
-   "humidity": 90.34,
-   "uv_index": 0.23,
-   "wind_speed": 1.19,
-   "rain_probability": 0.11,
-   "wind_direction": 23.96
-  },
   {
    "target_ts": 1798426800,
    "aqi": 219.84,
@@ -138,7 +83,7 @@
    "aqi": 226.09,
    "temperature": 17.81,
    "precipitation": 0.03,
-   "humidity": 58.49,
+   "humidity": 58.48,
    "uv_index": 0.86,
    "wind_speed": 1.42,
    "rain_probability": 0.09,
@@ -157,119 +102,174 @@
   },
   {
    "target_ts": 1798459200,
-   "aqi": 227.65,
-   "temperature": 15.9,
+   "aqi": 227.54,
+   "temperature": 15.82,
    "precipitation": 0.02,
    "humidity": 72.91,
-   "uv_index": 0.08,
+   "uv_index": 0.09,
    "wind_speed": 1.22,
    "rain_probability": 0.11,
-   "wind_direction": 0.09
+   "wind_direction": 2.21
   },
   {
    "target_ts": 1798462800,
-   "aqi": 229.4,
-   "temperature": 14.39,
+   "aqi": 229.15,
+   "temperature": 14.45,
    "precipitation": 0.02,
    "humidity": 75.3,
-   "uv_index": 0.09,
+   "uv_index": 0.08,
    "wind_speed": 1.17,
    "rain_probability": 0.11,
-   "wind_direction": 10.23
+   "wind_direction": 10.05
   },
   {
    "target_ts": 1798466400,
-   "aqi": 229.99,
-   "temperature": 13.7,
+   "aqi": 230.34,
+   "temperature": 13.88,
    "precipitation": 0.04,
    "humidity": 77.37,
-   "uv_index": 0.1,
+   "uv_index": 0.09,
    "wind_speed": 1.1,
    "rain_probability": 0.12,
-   "wind_direction": 19.38
+   "wind_direction": 14.82
   },
   {
    "target_ts": 1798470000,
-   "aqi": 230.43,
-   "temperature": 12.93,
+   "aqi": 230.32,
+   "temperature": 13.28,
    "precipitation": 0.06,
    "humidity": 78.41,
-   "uv_index": 0.09,
+   "uv_index": 0.06,
    "wind_speed": 1.07,
    "rain_probability": 0.12,
-   "wind_direction": 24.67
+   "wind_direction": 16.58
   },
   {
    "target_ts": 1798473600,
-   "aqi": 230.01,
-   "temperature": 12.44,
+   "aqi": 229.68,
+   "temperature": 12.85,
    "precipitation": 0.05,
    "humidity": 79.67,
-   "uv_index": 0.04,
-   "wind_speed": 1.0,
+   "uv_index": 0.0,
+   "wind_speed": 1.01,
    "rain_probability": 0.11,
-   "wind_direction": 28.49
+   "wind_direction": 17.58
   },
   {
    "target_ts": 1798477200,
-   "aqi": 230.39,
-   "temperature": 10.87,
+   "aqi": 229.23,
+   "temperature": 11.17,
    "precipitation": 0.02,
    "humidity": 81.72,
    "uv_index": 0.0,
-   "wind_speed": 0.98,
+   "wind_speed": 1.0,
    "rain_probability": 0.12,
-   "wind_direction": 67.6
+   "wind_direction": 57.21
   },
   {
    "target_ts": 1798480800,
-   "aqi": 230.1,
-   "temperature": 10.53,
+   "aqi": 228.16,
+   "temperature": 10.78,
    "precipitation": 0.01,
-   "humidity": 83.03,
+   "humidity": 84.71,
    "uv_index": 0.0,
-   "wind_speed": 0.99,
+   "wind_speed": 1.03,
    "rain_probability": 0.13,
-   "wind_direction": 64.97
+   "wind_direction": 62.45
   },
   {
    "target_ts": 1798484400,
-   "aqi": 230.23,
-   "temperature": 11.06,
+   "aqi": 228.09,
+   "temperature": 11.16,
    "precipitation": 0.01,
-   "humidity": 84.55,
+   "humidity": 84.9,
    "uv_index": 0.0,
-   "wind_speed": 0.98,
+   "wind_speed": 1.03,
    "rain_probability": 0.14,
-   "wind_direction": 35.54
+   "wind_direction": 33.31
   },
   {
    "target_ts": 1798488000,
-   "aqi": 230.38,
-   "temperature": 10.13,
+   "aqi": 230.77,
+   "temperature": 10.11,
    "precipitation": 0.05,
-   "humidity": 85.24,
+   "humidity": 86.07,
    "uv_index": 0.0,
-   "wind_speed": 1.0,
-   "rain_probability": 0.15,
-   "wind_direction": 35.18
+   "wind_speed": 1.06,
+   "rain_probability": 0.14,
+   "wind_direction": 33.42
   },
   {
    "target_ts": 1798491600,
-   "aqi": 232.69,
-   "temperature": 8.98,
+   "aqi": 232.28,
+   "temperature": 8.45,
    "precipitation": 0.04,
-   "humidity": 84.69,
+   "humidity": 88.87,
    "uv_index": 0.0,
-   "wind_speed": 1.06,
-   "rain_probability": 0.15,
-   "wind_direction": 55.38
+   "wind_speed": 1.1,
+   "rain_probability": 0.14,
+   "wind_direction": 55.6
+  },
+  {
+   "target_ts": 1798495200,
+   "aqi": 234.87,
+   "temperature": 8.16,
+   "precipitation": 0.07,
+   "humidity": 92.23,
+   "uv_index": 0.0,
+   "wind_speed": 1.11,
+   "rain_probability": 0.14,
+   "wind_direction": 32.36
+  },
+  {
+   "target_ts": 1798498800,
+   "aqi": 236.53,
+   "temperature": 8.1,
+   "precipitation": 0.11,
+   "humidity": 93.66,
+   "uv_index": 0.09,
+   "wind_speed": 1.12,
+   "rain_probability": 0.13,
+   "wind_direction": 17.73
+  },
+  {
+   "target_ts": 1798502400,
+   "aqi": 235.54,
+   "temperature": 7.64,
+   "precipitation": 0.04,
+   "humidity": 93.09,
+   "uv_index": 0.12,
+   "wind_speed": 1.14,
+   "rain_probability": 0.13,
+   "wind_direction": 9.89
+  },
+  {
+   "target_ts": 1798506000,
+   "aqi": 234.41,
+   "temperature": 7.11,
+   "precipitation": 0.04,
+   "humidity": 94.12,
+   "uv_index": 0.12,
+   "wind_speed": 1.16,
+   "rain_probability": 0.14,
+   "wind_direction": 6.63
+  },
+  {
+   "target_ts": 1798509600,
+   "aqi": 237.76,
+   "temperature": 6.83,
+   "precipitation": 0.04,
+   "humidity": 94.38,
+   "uv_index": 0.13,
+   "wind_speed": 1.15,
+   "rain_probability": 0.17,
+   "wind_direction": 5.44
   }
  ],
  "alerts": [
   {
    "type": "air",
-   "what": "AQI up to 233",
+   "what": "AQI up to 238",
    "public": "Limit long outdoor activity.",
    "sensitive": "Stay indoors and keep windows closed.",
    "outdoor": "Wear a well-fitted N95 mask and take indoor breaks."
@@ -280,35 +280,35 @@
   {
    "metric": "temperature",
    "type": "data",
-   "score": 3.387,
+   "score": 1.46,
    "threshold": 0.25,
    "action": "logged and team alerted; retrain needed"
   },
   {
    "metric": "humidity",
    "type": "data",
-   "score": 0.83,
+   "score": 0.441,
    "threshold": 0.25,
    "action": "logged and team alerted; retrain needed"
   },
   {
    "metric": "aqi",
    "type": "data",
-   "score": 0.842,
+   "score": 1.595,
    "threshold": 0.25,
    "action": "logged and team alerted; retrain needed"
   },
   {
    "metric": "aqi",
    "type": "model",
-   "score": 84.507,
+   "score": 84.562,
    "threshold": 25.054,
    "action": "logged and team alerted; retrain needed"
   },
   {
    "metric": "precipitation",
    "type": "model",
-   "score": 0.869,
+   "score": 0.865,
    "threshold": 0.533,
    "action": "logged and team alerted; retrain needed"
   }
@@ -368,6 +368,15 @@
     "prompt": "Write a short news-style weather report (under 120 words) for Lahore, next 24 hours. Use only these facts: {\"temperature_C\": [9.0, 18.0], \"humidity_percent\": [58.0, 90.0], \"max_AQI\": 233, \"max_UV\": 2, \"max_wind_m_s\": 1.4, \"max_rain_chance_percent\": 15, \"rain_mm_total\": 1.0, \"alerts\": [\"AQI up to 233\"]}",
     "response": "**Lahore Weather Update \u2013 Next 24\u202fHours**\n\nTemperatures will swing between a chilly 9\u202f\u00b0C overnight and a mild 18\u202f\u00b0C by late afternoon. Humidity will rise from 58\u202f% in the morning to a humid 90\u202f% in the evening. Expect light showers, with a 15\u202f% chance of rain delivering up to 1\u202fmm of precipitation. Winds will stay gentle, topping out at 1.4\u202fm\u202fs\u207b\u00b9. UV exposure remains low, with a maximum index of 2. Air quality is a concern, as the AQI may reach 233 \u2013 an alert has been issued for the elevated level. Stay tuned for any changes.",
     "latency": 0.7570016384124756,
+    "status": "ok"
+   },
+   {
+    "time": "2026-12-28 02:06:03.024522+00:00",
+    "agent": "alert",
+    "model": "openai/gpt-oss-120b",
+    "prompt": "Write a 2-sentence public weather warning for Lahore. Use only these facts, add no numbers: [{\"type\": \"air\", \"what\": \"AQI up to 238\", \"public\": \"Limit long outdoor activity.\", \"sensitive\": \"Stay indoors and keep windows closed.\", \"outdoor\": \"Wear a well-fitted N95 mask and take indoor breaks.\"}]",
+    "response": "Air quality in Lahore is poor, so limit long outdoor activity and, if you are sensitive, stay indoors and keep windows closed. If you must be outside, wear a well\u2011fitted N95 mask and take indoor breaks.",
+    "latency": 0.915442943572998,
     "status": "ok"
    }
   ],
@@ -567,6 +576,46 @@
     "score": 0.869138574026168,
     "threshold": 0.533,
     "action": "logged and team alerted; retrain needed"
+   },
+   {
+    "time": "2026-12-28 02:06:03.024522+00:00",
+    "metric": "temperature",
+    "drift_type": "data",
+    "score": 1.4596317227360376,
+    "threshold": 0.25,
+    "action": "logged and team alerted; retrain needed"
+   },
+   {
+    "time": "2026-12-28 02:06:03.024522+00:00",
+    "metric": "humidity",
+    "drift_type": "data",
+    "score": 0.44082109665879327,
+    "threshold": 0.25,
+    "action": "logged and team alerted; retrain needed"
+   },
+   {
+    "time": "2026-12-28 02:06:03.024522+00:00",
+    "metric": "aqi",
+    "drift_type": "data",
+    "score": 1.5945587805560602,
+    "threshold": 0.25,
+    "action": "logged and team alerted; retrain needed"
+   },
+   {
+    "time": "2026-12-28 02:06:03.024522+00:00",
+    "metric": "aqi",
+    "drift_type": "model",
+    "score": 84.5621369642095,
+    "threshold": 25.0536,
+    "action": "logged and team alerted; retrain needed"
+   },
+   {
+    "time": "2026-12-28 02:06:03.024522+00:00",
+    "metric": "precipitation",
+    "drift_type": "model",
+    "score": 0.8646910125740627,
+    "threshold": 0.533,
+    "action": "logged and team alerted; retrain needed"
    }
   ],
   "alerts": [
@@ -605,6 +654,15 @@
     "sensitive": "Stay indoors and keep windows closed.",
     "outdoor": "Wear a well-fitted N95 mask and take indoor breaks.",
     "message": "Residents of Lahore are warned that the air\u2011quality index is extremely high, so limit long outdoor activity. Stay indoors with windows closed, wear a well\u2011fitted N95 mask and take indoor breaks."
+   },
+   {
+    "time": "2026-12-28 02:06:03.024522+00:00",
+    "type": "air",
+    "what": "AQI up to 238",
+    "public": "Limit long outdoor activity.",
+    "sensitive": "Stay indoors and keep windows closed.",
+    "outdoor": "Wear a well-fitted N95 mask and take indoor breaks.",
+    "message": "Air quality in Lahore is poor, so limit long outdoor activity and, if you are sensitive, stay indoors and keep windows closed. If you must be outside, wear a well\u2011fitted N95 mask and take indoor breaks."
    }
   ]
  }
