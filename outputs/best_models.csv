@@ -1,9 +1,9 @@
 target,model,RMSE
-aqi,random_forest,18.512
-humidity,sarimax,6.148
-precipitation,sarimax,0.407
-temperature,ridge,1.434
-uv_index,ridge,0.396
-wind_dir_cos,random_forest,0.59
-wind_dir_sin,lstm,0.681
-wind_speed,lstm,0.734
+aqi,random_forest,18.407
+humidity,sarimax,6.164
+precipitation,sarimax,0.406
+temperature,ridge,1.43
+uv_index,ridge,0.395
+wind_dir_cos,ridge,0.593
+wind_dir_sin,lstm,0.69
+wind_speed,lstm,0.728
